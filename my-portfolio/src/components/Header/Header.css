@@ -1,17 +1,19 @@
-.header {
+header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
   background-color: #1E3A5F;
-  color: white;
+  color: #1E3A5F;
+  height: 4rem;
+  margin: 2px 0 10px 0;
 }
 
 .header__nav a {
-  color: #E2E8F0;
+  color: #1E3A5F;
   text-decoration: none;
   margin-left: 1.5rem;
   font-size: 1rem;
 }
 
-.header__nav a:hover { color: #00B0F0; }
+.header__nav a:hover { color: #1e3a5f75; }

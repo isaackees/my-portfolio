@@ -1,3 +1,4 @@
+import Card from '../Card/Card.jsx';
 import './Main.css';
 
 function Main() {
@@ -15,6 +16,14 @@ function Main() {
           I am a passionate Full Stack developer learning React. I love
           creating clean, component-driven UIs.
         </p>
+      </section>
+      <section className='services'>
+        <h3 className="services"> Services</h3>
+        <div className="card">
+          <Card title= "Card 1" description= "this is the description for card 1" />
+          <Card title= "Card 2" description= "this is the description for card 2" />
+          <Card title= "Card 3" description= "this is the description for card 3" />
+        </div>
       </section>
     </main>
   );

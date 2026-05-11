@@ -15,3 +15,8 @@
   font-size: 1rem;
 }
 .about { padding: 3rem 2rem; max-width: 700px; margin: 0 auto; }
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
